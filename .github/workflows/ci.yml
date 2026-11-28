@@ -12,7 +12,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: pip install -r src/requirements.txt pytest
+        run: pip install -r src/requirements.txt pytest pillow
       - name: Make test image and run tests
         run: |
           python tests/make_test_image.py
