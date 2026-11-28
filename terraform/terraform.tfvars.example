@@ -1,0 +1,6 @@
+project_name = "face-recognition"
+environment  = "dev"
+aws_region   = "us-east-1"
+# Build and push the container image first, then set this:
+# image_uri = "123456789012.dkr.ecr.us-east-1.amazonaws.com/face-recognition:latest"
+image_uri = ""
